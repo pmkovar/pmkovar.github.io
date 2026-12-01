@@ -1,3 +1,7 @@
-cv/pmkovar.pdf
-/pmkovar.pdf
+# Local Ruby setup
+/vendor/
+/.bundle/
+
+# Generated site and CV
+/output/
 *.html

@@ -1,4 +1,5 @@
 = pmkovar.github.io
+:lang: la
 :stylesheet: forma.css
 :nofooter:
 

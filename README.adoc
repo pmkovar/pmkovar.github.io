@@ -1,6 +1,16 @@
 = pmkovar.github.io
 
+== Building locally
+
+Requirements: Ruby 3.2+ and Bundler (CI uses the version in `.ruby-version`).
+
+[source,sh]
+----
+./setup.sh    # Install gems into vendor/bundle
+./build.sh    # Write output/index.html and output/pmkovar.pdf
+----
+
 == Credits
 
-The CV template used here is based on https://github.com/poznachowski/cv/ by
-Grzegorz Poznachowski.
+The CV template used here is originally based on https://github.com/poznachowski/cv/
+by Grzegorz Poznachowski.
