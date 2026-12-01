@@ -1,32 +1,79 @@
+# CV theme: Noto Sans throughout, charcoal text, burgundy accents.
+# Font size and spacing are tuned to keep the CV at two A4 pages.
+
 extends: default
 
+font:
+  catalog:
+    merge: true
+    Noto Sans:
+      normal: GEM_FONTS_DIR/notosans-regular-subset.ttf
+      bold: GEM_FONTS_DIR/notosans-bold-subset.ttf
+      italic: GEM_FONTS_DIR/notosans-italic-subset.ttf
+      bold_italic: GEM_FONTS_DIR/notosans-bold_italic-subset.ttf
+
 page:
-  margin: [0.4in, 0.35in, 0.5in, 0.35in]
+  margin: [0.45in, 0.55in, 0.4in, 0.55in]
 
 base:
+  font-family: Noto Sans
   font-size: 8.5
+  font-color: "#26292e"
+  line-height: 1.28
+  text-align: left
+  border-color: "#dadde2"
+
+link:
+  font-color: "#960019"
+
+heading:
+  font-family: Noto Sans
+  font-color: "#26292e"
+  font-style: bold
 
 heading-h1:
-  margin-top: 16
-  margin-bottom: 10
-  font-size: 14
+  font-size: 22
   font-color: "#960019"
-  text-transform: uppercase
+  text-align: left
+  text-transform: none
+  margin-top: 0
+  margin-bottom: 4
 
 heading-h2:
   margin-page-top: 0
-  margin-top: 0
-  margin-bottom: 6
-  font-size: 10
+  margin-top: 10
+  margin-bottom: 5
+  font-size: 9.5
   text-transform: uppercase
-  border-width: [0, 0, 1, 0]
+  border-width: [0, 0, 0.5, 0]
   border-color: "#960019"
+  padding-bottom: 2
 
 table:
+  border-color: "#dadde2"
   cell:
-    line-height: 1
-    padding: [0, 0, 2, 2]
+    line-height: 1.25
+    padding: [0, 0, 0, 0]
 
 list:
-  indent: 10
-  item-spacing: 2
+  indent: 11
+  item-spacing: 1
+
+role:
+  tagline:
+    font-size: 10
+    font-color: "#6b7280"
+
+footer:
+  font-size: 8
+  font-color: "#8a8f98"
+  recto:
+    left:
+      content: 'Petr Kovar'
+    right:
+      content: '{page-number}'
+  verso:
+    left:
+      content: 'Petr Kovar'
+    right:
+      content: '{page-number}'
